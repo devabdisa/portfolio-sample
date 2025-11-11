@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Developer Portfolio</title>
+	<meta name="description" content="A modern, gradient-driven developer portfolio showcasing projects, skills, and experience." />
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css" />
+	<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%236a5cff'/%3E%3Cstop offset='1' stop-color='%23ff6aa2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='45' fill='url(%23g)'/%3E%3C/svg%3E">
+</head>
+<body>
+	<header class="site-header">
+		<div class="container nav">
+			<a class="brand" href="#home">
+				<span class="brand-mark" aria-hidden="true">◆</span>
+				<span class="brand-text">Your Name</span>
+			</a>
+			<nav class="main-nav" aria-label="Primary">
+				<a href="#about">About</a>
+				<a href="#skills">Skills</a>
+				<a href="#projects">Projects</a>
+				<a href="#experience">Experience</a>
+				<a href="#contact" class="btn btn--nav">Contact</a>
+			</nav>
+		</div>
+	</header>
+
+	<main id="home">
+		<section class="hero">
+			<div class="container hero__inner">
+				<div class="hero__copy">
+					<p class="eyebrow">Full-Stack Developer</p>
+					<h1>Crafting high-quality web experiences with a love for gradients</h1>
+					<p class="lede">I design and build fast, accessible, and scalable products. I care about clean code, thoughtful UX, and pixel-perfect details.</p>
+					<div class="hero__actions">
+						<a class="btn btn--primary" href="#projects">View Projects</a>
+						<a class="btn btn--ghost" href="#contact">Get In Touch</a>
+					</div>
+					<ul class="quick-stats" aria-label="Quick stats">
+						<li><strong>5+</strong> Years Experience</li>
+						<li><strong>20+</strong> Projects</li>
+						<li><strong>100%</strong> Passion</li>
+					</ul>
+				</div>
+				<div class="hero__visual">
+					<div class="orb orb--one"></div>
+					<div class="orb orb--two"></div>
+					<div class="card profile">
+						<img class="profile__avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=400&auto=format&fit=crop" alt="Portrait of the developer" />
+						<div class="profile__meta">
+							<h3>Your Name</h3>
+							<p>Building delightful interfaces and robust systems.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="about" class="section section--alt">
+			<div class="container">
+				<header class="section__head">
+					<p class="eyebrow">About</p>
+					<h2>Who I am</h2>
+				</header>
+				<div class="split">
+					<div>
+						<p>I'm a developer focused on creating performant and accessible web apps. I enjoy working across the stack, from elegant UIs to well-architected APIs.</p>
+						<p>When I'm not coding, you'll find me exploring design trends, documenting patterns, or sipping coffee while sketching ideas.</p>
+					</div>
+					<ul class="facts">
+						<li><span>Location</span><strong>Your City, Country</strong></li>
+						<li><span>Focus</span><strong>Frontend • Design Systems • DX</strong></li>
+						<li><span>Availability</span><strong>Open to freelance</strong></li>
+					</ul>
+				</div>
+			</div>
+		</section>
+
+		<section id="skills" class="section">
+			<div class="container">
+				<header class="section__head">
+					<p class="eyebrow">Skills</p>
+					<h2>What I use</h2>
+				</header>
+				<ul class="badge-cloud" aria-label="Skills">
+					<li class="badge">HTML5</li>
+					<li class="badge">CSS3</li>
+					<li class="badge">JavaScript</li>
+					<li class="badge">TypeScript</li>
+					<li class="badge">Node.js</li>
+					<li class="badge">Express</li>
+					<li class="badge">REST APIs</li>
+					<li class="badge">Git</li>
+					<li class="badge">Figma</li>
+					<li class="badge">Accessibility</li>
+					<li class="badge">Testing</li>
+					<li class="badge">Performance</li>
+				</ul>
+			</div>
+		</section>
+
+		<section id="projects" class="section section--alt">
+			<div class="container">
+				<header class="section__head">
+					<p class="eyebrow">Projects</p>
+					<h2>Selected work</h2>
+				</header>
+				<div class="grid projects">
+					<article class="card project">
+						<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop" alt="Project preview" class="project__img" />
+						<div class="project__body">
+							<h3>GradientHub</h3>
+							<p>A curated collection of gradient palettes with CSS export and live preview.</p>
+							<ul class="chips">
+								<li>HTML</li><li>CSS</li><li>Vanilla JS</li>
+							</ul>
+							<div class="project__links">
+								<a class="btn btn--ghost" href="#" aria-label="View live project">Live</a>
+								<a class="btn btn--ghost" href="#" aria-label="View source code">Code</a>
+							</div>
+						</div>
+					</article>
+					<article class="card project">
+						<img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop" alt="Project preview" class="project__img" />
+						<div class="project__body">
+							<h3>DevNotes</h3>
+							<p>A minimal notes app for developers with tags and syntax-highlighted snippets.</p>
+							<ul class="chips">
+								<li>HTML</li><li>CSS</li><li>LocalStorage</li>
+							</ul>
+							<div class="project__links">
+								<a class="btn btn--ghost" href="#" aria-label="View live project">Live</a>
+								<a class="btn btn--ghost" href="#" aria-label="View source code">Code</a>
+							</div>
+						</div>
+					</article>
+					<article class="card project">
+						<img src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?q=80&w=1200&auto=format&fit=crop" alt="Project preview" class="project__img" />
+						<div class="project__body">
+							<h3>UX Patterns</h3>
+							<p>A library of accessible UI patterns with examples and guidelines.</p>
+							<ul class="chips">
+								<li>Semantics</li><li>A11y</li><li>Design</li>
+							</ul>
+							<div class="project__links">
+								<a class="btn btn--ghost" href="#" aria-label="View live project">Live</a>
+								<a class="btn btn--ghost" href="#" aria-label="View source code">Code</a>
+							</div>
+						</div>
+					</article>
+				</div>
+			</div>
+		</section>
+
+		<section id="experience" class="section">
+			<div class="container">
+				<header class="section__head">
+					<p class="eyebrow">Experience</p>
+					<h2>Where I’ve worked</h2>
+				</header>
+				<div class="timeline">
+					<div class="timeline__item">
+						<div class="timeline__dot" aria-hidden="true"></div>
+						<div class="timeline__content">
+							<h3>Senior Frontend Developer — Acme Co.</h3>
+							<p class="muted">2023 — Present</p>
+							<p>Led the design system initiative, improving UI consistency and accessibility across 10+ apps.</p>
+						</div>
+					</div>
+					<div class="timeline__item">
+						<div class="timeline__dot" aria-hidden="true"></div>
+						<div class="timeline__content">
+							<h3>Full-Stack Developer — Pixel Labs</h3>
+							<p class="muted">2021 — 2023</p>
+							<p>Built performant web apps and APIs with a focus on developer experience and resiliency.</p>
+						</div>
+					</div>
+					<div class="timeline__item">
+						<div class="timeline__dot" aria-hidden="true"></div>
+						<div class="timeline__content">
+							<h3>Frontend Engineer — Freelance</h3>
+							<p class="muted">2019 — 2021</p>
+							<p>Shipped responsive websites for startups and creators with clean, maintainable code.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="contact" class="section section--alt">
+			<div class="container">
+				<header class="section__head">
+					<p class="eyebrow">Contact</p>
+					<h2>Let’s work together</h2>
+				</header>
+				<div class="contact">
+					<div>
+						<p>If you’d like to chat about a project or just say hi, my inbox is always open. I’ll try my best to get back to you!</p>
+						<ul class="contact__links">
+							<li><a href="mailto:you@example.com">you@example.com</a></li>
+							<li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+							<li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+							<li><a href="https://twitter.com/" target="_blank" rel="noopener">Twitter</a></li>
+						</ul>
+					</div>
+					<form class="contact__form" action="#" method="post" aria-label="Contact form">
+						<label>
+							<span>Name</span>
+							<input type="text" name="name" placeholder="Your name" required />
+						</label>
+						<label>
+							<span>Email</span>
+							<input type="email" name="email" placeholder="you@example.com" required />
+						</label>
+						<label>
+							<span>Message</span>
+							<textarea name="message" rows="4" placeholder="Tell me about your project" required></textarea>
+						</label>
+						<button class="btn btn--primary btn--block" type="submit">Send Message</button>
+					</form>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container footer__inner">
+			<p class="muted">© <span id="year">2025</span> Your Name. All rights reserved.</p>
+			<a class="to-top" href="#home" aria-label="Back to top">↑</a>
+		</div>
+	</footer>
+</body>
+</html>
+
+
